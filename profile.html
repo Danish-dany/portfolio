@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initialscale=1.0">
+<style>
+    body, h1, h2, p { margin: 0;
+padding: 0;
+color: navy;
+    background-color: peachpuff;
+}
+/* Global Styles */ body {
+font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+}
+header {
+background-color: pink; color: brown;
+text-align: center; padding: 1rem;
+}
+main { padding: 2rem;
+    
+}
+.profile { display: flex;
+align-items: center;
+}
+.photo { flex: 1;
+padding: 0 2rem;
+}
+.photo img { max-width: 100%; height: auto;
+border-radius: 50%;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.bio { flex: 2;
+}
+footer {
+text-align: center; padding: 1rem 0;
+background-color: red; color: lightblue;
+}
+/* Media Queries */
+@media screen and (max-width: 768px) {
+.profile {
+flex-direction: column;
+}
+}
+</style>
+<title>Your Portfolio</title>
+</head>
+<body>
+<header>
+<h1>Your Name</h1>
+</header>
+<main>
+<section class="profile">
+<div class="photo">
+<img src="profile.jpg" alt="Your Photo">
+</div>
+<div class="bio">
+<h2>About Me</h2>
+<p>
+My name is Danish Muhammed Hans. I am pursuing my degree of btech of cse in nmamit.Currently I am a second year student with more passionate to learn about new things
+</p>
+</div>
+</section>
+</main>
+<footer>
+<p>&copy; 2025 Danish. All rights reserved. </p>
+</footer>
+</body>
+</html>
